@@ -95,20 +95,12 @@ and personalized promotions.
 
 ## Project Structure
 ```
-Mall-Customer-Segmentation/
-│
-├── data/
-│ └── Mall_Customers.csv
-│
-├── notebooks/
-│ └── Mall_Customer_Segmentation.ipynb
-│
-├── outputs/
-│ └── Customer_Segments.csv
-│
+Market_Segmentation_Using_Clustering/
+├── Marget_Segmentation.ipynb
+├── Mall_Customers.csv
+├── Customer_Segments.csv
 ├── requirements.txt
-├── README.md
-└── .gitignore
+└── README.md
 ```
 
 
@@ -123,7 +115,7 @@ pip install -r requirements.txt
 
 ### 2. Run the Notebook
 ```
-jupyter notebook notebooks/Mall_Customer_Segmentation.ipynb
+jupyter notebook Marget_Segmentation.ipynb
 ```
 
 ## Output
